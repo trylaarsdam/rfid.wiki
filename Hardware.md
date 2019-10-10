@@ -13,6 +13,7 @@ The RFID sensor I'm working with uses SPI for communication, along with a reset 
 * SDA/SS/CS - 10*
 * RST - 9*
 Disclaimer (*) = Can be reconfigured on lines 36-37 or by changing `#define RST_PIN` or `#define SS_PIN`.
+
 ##LED Wiring
 * Green LED - 8
 * Red LED - 6
