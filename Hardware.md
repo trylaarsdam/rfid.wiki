@@ -17,7 +17,8 @@ Disclaimer (*) = Can be reconfigured on lines 36-37 or by changing `#define RST_
 * Green LED - 8
 * Red LED - 6
 * Blue LED - 5
-* Write Override (When High) - 4
-* Unauth Override (When High) - 3
-##OLED Screen Wiring
+* Write Override (When High) - 4*
+* Unauth Override (When High) - 3*
+Disclaimer (*) = Will perform its function when that pin is high, or randomly if you forget to pull it to ground.
+## OLED Screen Wiring
 Pick the main I2C SCK/SDA ports on your board. Not much I can do to help you.
